@@ -1,12 +1,90 @@
 {
-  "updatedAt": "2026-12-03T08:30:00+09:00",
-  "priceBasis": "2026-12-03 오전 8시 10~20분, 쿠팡 상품 페이지·쿠팡 파트너스·토스쇼핑 쉐어링크에서 직접 확인한 판매가",
+  "updatedAt": "2026-12-04T08:20:00+09:00",
+  "priceBasis": "2026-12-04 오전 8시 10~20분, 쿠팡 파트너스 상품 조회와 토스쇼핑 쉐어링크에서 직접 확인한 판매가",
   "channels": {
     "youtube": "https://www.youtube.com/@jangbagunirob",
     "blog": "https://blog.naver.com/jangbagunirob",
     "instagram": "https://www.instagram.com/yougyeom0/"
   },
   "deals": [
+    {
+      "no": 23,
+      "id": "toss-cable-knit-fleece-pajama",
+      "name": "꽈배기 수면 잠옷 상하의 세트, 브라운, FREE, 1세트",
+      "channel": "toss",
+      "shop": "토스쇼핑 · 마전동",
+      "category": "뷰티·패션",
+      "originalPrice": null,
+      "price": 8150,
+      "reason": "상하의 한 세트 8,150원, 집에서 입는 겨울 잠옷",
+      "meta": "평점 4.3 · 리뷰 93 · FREE · 내일 도착",
+      "note": "꽈배기 패턴 도톰한 소재 · 색상별 가격 차이 있음",
+      "icon": "pajama",
+      "link": "https://toss.shopping/_m/PLWuloap",
+      "linkLabel": "토스쇼핑에서 보기",
+      "today": true,
+      "tags": [
+        "쉐어링크"
+      ],
+      "affiliate": {
+        "type": "toss",
+        "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      },
+      "updatedAt": "2026-12-04T08:20:00+09:00",
+      "priceBasis": "토스쇼핑 쉐어링크 링크 관리 2026-12-04 08:15 판매가"
+    },
+    {
+      "no": 22,
+      "id": "homplanet-partition-heater-d2401",
+      "name": "홈플래닛 접이식 파티션 히터, D2401, 그레이",
+      "channel": "coupang",
+      "shop": "쿠팡",
+      "category": "가전·디지털",
+      "originalPrice": 38990,
+      "price": 32990,
+      "reason": "접이식 파티션 히터, 무릎담요 함께 오는 구성",
+      "meta": "그레이 · 정가 38,990원 → 15% 할인",
+      "note": "판매가 32,990원 (2026-12-04 조회)",
+      "icon": "heater",
+      "link": "https://link.coupang.com/a/jb3RbqK2DI",
+      "linkLabel": "쿠팡에서 보기",
+      "today": true,
+      "tags": [
+        "가성비"
+      ],
+      "affiliate": {
+        "type": "coupang",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      },
+      "updatedAt": "2026-12-04T08:20:00+09:00",
+      "priceBasis": "쿠팡 파트너스 상품 조회 2026-12-04 08:12 판매가"
+    },
+    {
+      "no": 21,
+      "id": "homplanet-mini-fan-heater-ndq2531",
+      "name": "홈플래닛 탁상용 미니 온풍기, NDQ2531, 화이트",
+      "channel": "coupang",
+      "shop": "쿠팡",
+      "category": "가전·디지털",
+      "originalPrice": 13990,
+      "price": 13670,
+      "reason": "책상 위에 두는 1만원대 미니 온풍기",
+      "meta": "탁상용 · 화이트 · 정가 13,990원 → 2% 할인",
+      "note": "판매가 13,670원 (2026-12-04 조회)",
+      "icon": "heater",
+      "link": "https://link.coupang.com/a/jb3PrtpNeu",
+      "linkLabel": "쿠팡에서 보기",
+      "today": true,
+      "tags": [
+        "가성비"
+      ],
+      "affiliate": {
+        "type": "coupang",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      },
+      "updatedAt": "2026-12-04T08:20:00+09:00",
+      "priceBasis": "쿠팡 파트너스 상품 조회 2026-12-04 08:08 판매가"
+    },
     {
       "no": 20,
       "id": "toss-silk-scarf-4",
@@ -22,7 +100,7 @@
       "icon": "scarf",
       "link": "https://toss.shopping/_m/nEd9CNLl",
       "linkLabel": "토스쇼핑에서 보기",
-      "today": true,
+      "today": false,
       "tags": [
         "쉐어링크"
       ],
@@ -46,7 +124,7 @@
       "icon": "gloves",
       "link": "https://link.coupang.com/a/japcwkZd8K",
       "linkLabel": "쿠팡에서 보기",
-      "today": true,
+      "today": false,
       "tags": [
         "로켓배송"
       ],
@@ -70,7 +148,7 @@
       "icon": "earmuff",
       "link": "https://link.coupang.com/a/jao7t7mxG0",
       "linkLabel": "쿠팡에서 보기",
-      "today": true,
+      "today": false,
       "tags": [
         "무료배송"
       ],
@@ -421,5 +499,5 @@
       "tags": []
     }
   ],
-  "nextNo": 21
+  "nextNo": 24
 }
