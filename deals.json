@@ -1,0 +1,425 @@
+{
+  "updatedAt": "2026-12-03T08:30:00+09:00",
+  "priceBasis": "2026-12-03 오전 8시 10~20분, 쿠팡 상품 페이지·쿠팡 파트너스·토스쇼핑 쉐어링크에서 직접 확인한 판매가",
+  "channels": {
+    "youtube": "https://www.youtube.com/@jangbagunirob",
+    "blog": "https://blog.naver.com/jangbagunirob",
+    "instagram": "https://www.instagram.com/yougyeom0/"
+  },
+  "deals": [
+    {
+      "no": 20,
+      "id": "toss-silk-scarf-4",
+      "name": "제이킨 고급스카프 세트 4매 (아이보리H·크림플라워·홀스베이지·블랙기하학)",
+      "channel": "toss",
+      "shop": "토스쇼핑 · 제이컴퍼니",
+      "category": "뷰티·패션",
+      "originalPrice": null,
+      "price": 7290,
+      "reason": "4장에 7,290원, 한 장 1,822원",
+      "meta": "평점 4.5 · 리뷰 1,228 · 67×67cm 실크 · 남녀공용",
+      "note": "토스쇼핑 남녀공용 실크스카프 1위 · 내일 도착",
+      "icon": "scarf",
+      "link": "https://toss.shopping/_m/nEd9CNLl",
+      "linkLabel": "토스쇼핑에서 보기",
+      "today": true,
+      "tags": [
+        "쉐어링크"
+      ],
+      "affiliate": {
+        "type": "toss",
+        "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      }
+    },
+    {
+      "no": 19,
+      "id": "glamguard-touch-gloves-1plus1",
+      "name": "1+1 글램가드 스마트폰 터치 기모 방한 장갑 2켤레",
+      "channel": "coupang",
+      "shop": "쿠팡",
+      "category": "뷰티·패션",
+      "originalPrice": 19800,
+      "price": 8900,
+      "reason": "1+1, 한 켤레 4,450원",
+      "meta": "평점 4.5 · 리뷰 4,426 · 기모 안감 · 터치 · M/L/XL",
+      "note": "로켓배송 · 내일(12/4) 도착",
+      "icon": "gloves",
+      "link": "https://link.coupang.com/a/japcwkZd8K",
+      "linkLabel": "쿠팡에서 보기",
+      "today": true,
+      "tags": [
+        "로켓배송"
+      ],
+      "affiliate": {
+        "type": "coupang",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      }
+    },
+    {
+      "no": 18,
+      "id": "k2-winter-earmuff",
+      "name": "K2 방한귀마개 (기모 안감·접이식)",
+      "channel": "coupang",
+      "shop": "쿠팡",
+      "category": "뷰티·패션",
+      "originalPrice": 7800,
+      "price": 7020,
+      "reason": "리뷰 1만 3천개, 접이식 기모",
+      "meta": "평점 4.5 · 리뷰 13,461 · 1만 명 이상 만족",
+      "note": "무료배송 · 12/5(토) 도착",
+      "icon": "earmuff",
+      "link": "https://link.coupang.com/a/jao7t7mxG0",
+      "linkLabel": "쿠팡에서 보기",
+      "today": true,
+      "tags": [
+        "무료배송"
+      ],
+      "affiliate": {
+        "type": "coupang",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      }
+    },
+    {
+      "no": 1,
+      "id": "drg-moisture-cream",
+      "name": "닥터지 레드 블레미쉬 클리어 모이스처 크림 70ml",
+      "channel": "coupang",
+      "shop": "쿠팡",
+      "category": "뷰티·패션",
+      "originalPrice": 39000,
+      "price": 19620,
+      "reason": "70ml 대용량, 한 달 1,000명 이상 구매",
+      "meta": "리뷰 916 · 모든 피부용 · 로켓배송",
+      "note": "10ml당 2,803원 · 오늘 도착",
+      "icon": "cream",
+      "link": "https://link.coupang.com/a/i8LSCGdB8K",
+      "linkLabel": "쿠팡에서 보기",
+      "today": false,
+      "tags": [
+        "로켓배송"
+      ],
+      "affiliate": {
+        "type": "coupang",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      }
+    },
+    {
+      "no": 2,
+      "id": "kamil-hand-cream",
+      "name": "카밀 핸드 앤 네일 크림 클래식 100ml×3",
+      "channel": "coupang",
+      "shop": "쿠팡",
+      "category": "뷰티·패션",
+      "originalPrice": 21600,
+      "price": 8190,
+      "reason": "10ml당 273원, 5만 명 이상 만족",
+      "meta": "리뷰 53,220 · 독일 제조 · 꽃향",
+      "note": "개당 2,730원 · 내일 도착",
+      "icon": "hand",
+      "link": "https://link.coupang.com/a/i8LT6zZL5M",
+      "linkLabel": "쿠팡에서 보기",
+      "today": false,
+      "tags": [
+        "로켓배송"
+      ],
+      "affiliate": {
+        "type": "coupang",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      }
+    },
+    {
+      "no": 3,
+      "id": "burtsbees-lipbalm",
+      "name": "버츠비 모이스춰라이징 립밤 허니 4.25g×3",
+      "channel": "coupang",
+      "shop": "쿠팡",
+      "category": "뷰티·패션",
+      "originalPrice": null,
+      "price": 9460,
+      "reason": "1만 명 이상 만족, 3개 묶음",
+      "meta": "리뷰 18,249 · 미국 제조 · 스틱형",
+      "note": "개당 3,153원 · 내일 도착",
+      "icon": "lip",
+      "link": "https://link.coupang.com/a/i8LVqEUWgC",
+      "linkLabel": "쿠팡에서 보기",
+      "today": false,
+      "tags": [
+        "로켓배송"
+      ],
+      "affiliate": {
+        "type": "coupang",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      }
+    },
+    {
+      "no": 4,
+      "id": "np-steam-humidifier",
+      "name": "엔퍼센트 5초세척 스텐가습기 NP-PUREPROS",
+      "channel": "blog",
+      "shop": "엔퍼센트 공식몰",
+      "category": "생활·주방",
+      "originalPrice": 198000,
+      "price": 139000,
+      "reason": "스테인리스 통세척 5초, 21dB로 조용해서 침실에 딱",
+      "meta": "리뷰 4.85 · 3.7만 · 1.1L / 40㎡",
+      "note": "쿠폰 적용 시 최대 137,000원",
+      "icon": "droplet",
+      "link": "https://blog.naver.com/jangbagunirob/224500498456",
+      "linkLabel": "블로그에서 비교 보기",
+      "today": false,
+      "tags": [
+        "무료배송"
+      ]
+    },
+    {
+      "no": 5,
+      "id": "foremong-water-mat",
+      "name": "포레몽 온수매트 미니",
+      "channel": "blog",
+      "shop": "포레몽 공식몰",
+      "category": "생활·주방",
+      "originalPrice": 219000,
+      "price": 179100,
+      "reason": "750×1,800mm 미니싱글, 원룸 침대에 남는 자리 없이",
+      "meta": "리뷰 4.78 · 1.9만 · EMF 인증",
+      "note": "세탁 가능 · 취침모드",
+      "icon": "bed",
+      "link": "https://blog.naver.com/jangbagunirob/224500498456",
+      "linkLabel": "블로그에서 비교 보기",
+      "today": false,
+      "tags": [
+        "무료배송"
+      ]
+    },
+    {
+      "no": 6,
+      "id": "samlip-hoppang",
+      "name": "삼립호빵 4종 혼합 (12입 2박스 + 크림빵 2봉)",
+      "channel": "blog",
+      "shop": "삼립 공식몰",
+      "category": "푸드·간식",
+      "originalPrice": 32900,
+      "price": 24900,
+      "reason": "겨울 밤 간식은 대용량으로, 4종 골라 먹는 재미",
+      "meta": "리뷰 4.64 · 4,462",
+      "note": "최대 23,900원 · 냉동보관",
+      "icon": "bread",
+      "link": "https://blog.naver.com/jangbagunirob/224500498456",
+      "linkLabel": "블로그에서 비교 보기",
+      "today": false,
+      "tags": [
+        "무료배송"
+      ]
+    },
+    {
+      "no": 7,
+      "id": "toss-samgyeopsal",
+      "name": "신선하랑 냉동 삼겹살 1kg × 2개",
+      "channel": "toss",
+      "shop": "토스쇼핑 · 청춘코리아",
+      "category": "푸드·간식",
+      "originalPrice": null,
+      "price": null,
+      "priceLabel": "토스쇼핑에서 확인",
+      "reason": "2kg 넉넉하게, 12월 8일 도착 예정",
+      "meta": "평점 4.6 · 리뷰 3,680",
+      "note": "토스 앱에서 열면 회원가 · 쿠폰가가 보여요",
+      "icon": "meat",
+      "link": "https://toss.shopping/_m/1ky01pac",
+      "linkLabel": "토스쇼핑에서 보기",
+      "today": false,
+      "tags": [
+        "쉐어링크"
+      ],
+      "affiliate": {
+        "type": "toss",
+        "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      }
+    },
+    {
+      "no": 8,
+      "id": "philips-hd9318",
+      "name": "필립스 3000시리즈 무선 전기포트 HD9318/00",
+      "channel": "blog",
+      "shop": "필립스",
+      "category": "생활·주방",
+      "originalPrice": 38500,
+      "price": 29000,
+      "reason": "1.7L·2,200W, 0.89kg 가벼워서 물 붓기 편해요",
+      "meta": "리뷰 4.83 · 5,235",
+      "note": "쿠폰 적용 시 최대 28,000원",
+      "icon": "kettle",
+      "link": "https://blog.naver.com/jangbagunirob/224500572731",
+      "linkLabel": "3종 비교 글 보기",
+      "today": false,
+      "tags": []
+    },
+    {
+      "no": 9,
+      "id": "tefal-subito",
+      "name": "테팔 수비토 무선 전기포트 1L",
+      "channel": "blog",
+      "shop": "테팔",
+      "category": "생활·주방",
+      "originalPrice": 55000,
+      "price": 40900,
+      "reason": "1L·2,400W, 한두 잔 끓이기 좋은 사이즈",
+      "meta": "리뷰 4.77 · 1,101",
+      "note": "쿠폰 적용 시 최대 39,900원",
+      "icon": "kettle",
+      "link": "https://blog.naver.com/jangbagunirob/224500572731",
+      "linkLabel": "3종 비교 글 보기",
+      "today": false,
+      "tags": []
+    },
+    {
+      "no": 10,
+      "id": "tefal-glass",
+      "name": "테팔 뉴 글라스 전기포트 KI6058K0",
+      "channel": "blog",
+      "shop": "테팔",
+      "category": "생활·주방",
+      "originalPrice": 65000,
+      "price": 44900,
+      "reason": "유리라 끓는 물이 눈에 보여요, 1.7L·1,850W",
+      "meta": "리뷰 4.85 · 240",
+      "note": "쿠폰 적용 시 최대 43,900원",
+      "icon": "kettle",
+      "link": "https://blog.naver.com/jangbagunirob/224500572731",
+      "linkLabel": "3종 비교 글 보기",
+      "today": false,
+      "tags": []
+    },
+    {
+      "no": 11,
+      "id": "efeios-drip",
+      "name": "에페이오스 온도조절 드립포트",
+      "channel": "blog",
+      "shop": "에페이오스",
+      "category": "생활·주방",
+      "originalPrice": 149000,
+      "price": 132000,
+      "reason": "1℃ 단위 온도조절, 핸드드립 시작할 때 무난해요",
+      "meta": "리뷰 4.84 · 454",
+      "note": "할인 폭은 작지만 가격이 잘 안 내려요",
+      "icon": "kettle",
+      "link": "https://blog.naver.com/jangbagunirob/224500572731",
+      "linkLabel": "3종 비교 글 보기",
+      "today": false,
+      "tags": []
+    },
+    {
+      "no": 12,
+      "id": "props-45w",
+      "name": "프롭스 45W PPS 보조배터리 20,000mAh",
+      "channel": "blog",
+      "shop": "프롭스",
+      "category": "가전·디지털",
+      "originalPrice": 65800,
+      "price": 43700,
+      "reason": "45W PPS 2포트, 기내 반입 되는 20,000mAh",
+      "meta": "리뷰 4.9 · 9,516 · 452g",
+      "note": "배송비 3,000원 별도 · 최대 39,300원",
+      "icon": "battery",
+      "link": "https://blog.naver.com/jangbagunirob/224500576261",
+      "linkLabel": "3종 비교 글 보기",
+      "today": false,
+      "tags": []
+    },
+    {
+      "no": 13,
+      "id": "bova-grip",
+      "name": "보바 그립 22.5W 보조배터리 20,000mAh",
+      "channel": "blog",
+      "shop": "보바",
+      "category": "가전·디지털",
+      "originalPrice": 62900,
+      "price": 45900,
+      "reason": "270g으로 가볍고, 한 손에 쥐는 그립형",
+      "meta": "리뷰 4.9 · 1.2만 · 찜 9,956",
+      "note": "무료배송 · 최대 45,400원",
+      "icon": "battery",
+      "link": "https://blog.naver.com/jangbagunirob/224500576261",
+      "linkLabel": "3종 비교 글 보기",
+      "today": false,
+      "tags": [
+        "무료배송"
+      ]
+    },
+    {
+      "no": 14,
+      "id": "ugreen-pb536",
+      "name": "유그린 넥소드 PB536 보조배터리",
+      "channel": "blog",
+      "shop": "유그린",
+      "category": "가전·디지털",
+      "originalPrice": 80000,
+      "price": 46900,
+      "reason": "케이블 일체형이라 선 안 챙겨도 돼요",
+      "meta": "리뷰 4.85 · 94 · 465g",
+      "note": "무료배송 · 할인율 41%",
+      "icon": "battery",
+      "link": "https://blog.naver.com/jangbagunirob/224500576261",
+      "linkLabel": "3종 비교 글 보기",
+      "today": false,
+      "tags": [
+        "무료배송"
+      ]
+    },
+    {
+      "no": 15,
+      "id": "anggeum-jjinppang",
+      "name": "앙금빵빵 잔기지 찐빵 950g",
+      "channel": "blog",
+      "shop": "앙금빵빵",
+      "category": "푸드·간식",
+      "originalPrice": 29900,
+      "price": 10900,
+      "reason": "100g당 1,516원, 쪄서 바로 먹는 겨울 간식",
+      "meta": "950g · 냉동 보관",
+      "note": "배송비 3,500원 별도 · 포함 14,400원",
+      "icon": "bread",
+      "link": "https://blog.naver.com/jangbagunirob/224500579153",
+      "linkLabel": "3종 비교 글 보기",
+      "today": false,
+      "tags": []
+    },
+    {
+      "no": 16,
+      "id": "swissmiss-hotchoco",
+      "name": "스위스미스 밀크핫초코 60스틱",
+      "channel": "blog",
+      "shop": "스위스미스",
+      "category": "푸드·간식",
+      "originalPrice": 19800,
+      "price": 16980,
+      "reason": "한 잔 333원, 60스틱이면 겨울 내내",
+      "meta": "리뷰 4.83 · 5,399 · 10g당 101원",
+      "note": "배송비 3,000원 별도",
+      "icon": "mug",
+      "link": "https://blog.naver.com/jangbagunirob/224500579153",
+      "linkLabel": "3종 비교 글 보기",
+      "today": false,
+      "tags": []
+    },
+    {
+      "no": 17,
+      "id": "hotteok",
+      "name": "추억의 맛조은 찹쌀호떡 80g",
+      "channel": "blog",
+      "shop": "맛조은",
+      "category": "푸드·간식",
+      "originalPrice": null,
+      "price": 1200,
+      "reason": "겨울 길거리 호떡 그대로, 10개면 개당 1,500원",
+      "meta": "80g · 1개 1,200원",
+      "note": "배송비 3,000원 별도 · 여러 개 살수록 이득",
+      "icon": "snack",
+      "link": "https://blog.naver.com/jangbagunirob/224500579153",
+      "linkLabel": "3종 비교 글 보기",
+      "today": false,
+      "tags": []
+    }
+  ],
+  "nextNo": 21
+}

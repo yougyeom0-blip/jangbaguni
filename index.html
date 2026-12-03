@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>장바구니털이범 · 오늘의 핫딜 번호 링크</title>
+  <meta name="description" content="쇼츠에서 본 그 상품, 번호만 누르면 쿠팡·토스로 바로 이동합니다. 매일 아침 9시 새 번호로 업데이트." />
+  <meta name="theme-color" content="#F7F2EA" />
+  <meta name="color-scheme" content="light" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icon-192.png" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="장바구니털이범" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+      <div class="brand">
+        <img class="logo" src="./icon-192.png" width="44" height="44" alt="" />
+        <div class="brand-text">
+          <h1>장바구니털이범</h1>
+          <p class="tagline">쇼츠에서 본 그 상품, <b>번호만 누르세요</b></p>
+        </div>
+      </div>
+
+      <div class="search" id="searchBox">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="6.6" />
+          <path d="m16.2 16.2 4 4" />
+        </svg>
+        <input id="q" type="search" inputmode="search" autocomplete="off"
+               placeholder="상품명 또는 번호로 찾기" aria-label="상품 검색" />
+        <button class="search-clear" id="qClear" type="button" aria-label="검색어 지우기">✕</button>
+      </div>
+
+      <nav class="channels" aria-label="채널 구독">
+        <a class="ch yt" href="https://www.youtube.com/@jangbagunirob" target="_blank" rel="noopener">
+          <span class="ch-dot" aria-hidden="true"></span>유튜브 구독
+        </a>
+        <a class="ch blog" href="https://blog.naver.com/jangbagunirob" target="_blank" rel="noopener">
+          <span class="ch-dot" aria-hidden="true"></span>블로그
+        </a>
+        <a class="ch ig" href="https://www.instagram.com/yougyeom0/" target="_blank" rel="noopener">
+          <span class="ch-dot" aria-hidden="true"></span>인스타
+        </a>
+      </nav>
+    </header>
+
+    <nav class="tabs" id="tabs" aria-label="판매처 필터">
+      <button class="tab is-on" type="button" data-ch="all">전체 <b id="cAll">0</b></button>
+      <button class="tab" type="button" data-ch="coupang">쿠팡 <b id="cCoupang">0</b></button>
+      <button class="tab" type="button" data-ch="toss">토스 <b id="cToss">0</b></button>
+    </nav>
+
+    <section class="list-box">
+      <p class="hint">최신 상품이 맨 위 · 번호를 누르면 바로 구매 페이지로 이동</p>
+      <ol class="list" id="list" aria-label="핫딜 번호 목록"></ol>
+      <div class="state" id="state" hidden>
+        <p class="state-title" id="stateTitle">불러오는 중</p>
+        <p class="state-text" id="stateText">잠시만 기다려 주세요.</p>
+        <button class="state-btn" id="stateBtn" type="button" hidden>전체 보기</button>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <p class="disc">
+        이 페이지는 <b>쿠팡 파트너스</b>·<b>토스쇼핑 쉐어링크</b> 활동의 일환으로 일정액의 수수료를 제공받습니다.
+        상품 가격·혜택은 판매처와 쿠폰에 따라 달라질 수 있으니 결제 직전 한 번 더 확인하세요.
+      </p>
+      <p class="basis" id="basis"></p>
+      <p class="copy">© 2026 장바구니털이범 · 매일 오전 9시 업데이트</p>
+    </footer>
+  </main>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
