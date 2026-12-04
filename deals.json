@@ -1,12 +1,90 @@
 {
-  "updatedAt": "2026-12-04T08:20:00+09:00",
-  "priceBasis": "2026-12-04 오전 8시 10~20분, 쿠팡 파트너스 상품 조회와 토스쇼핑 쉐어링크에서 직접 확인한 판매가",
+  "updatedAt": "2026-12-05T08:20:00+09:00",
+  "priceBasis": "2026-12-05 오전 8시 10~20분, 쿠팡 파트너스 상품 조회와 토스쇼핑 쉐어링크에서 직접 확인한 판매가",
   "channels": {
     "youtube": "https://www.youtube.com/@jangbagunirob",
     "blog": "https://blog.naver.com/jangbagunirob",
     "instagram": "https://www.instagram.com/yougyeom0/"
   },
   "deals": [
+    {
+      "no": 26,
+      "id": "honeyguma-mini-yakgwa-1kg",
+      "name": "꿀이구마 한입 미니 약과, 1kg, 1개",
+      "channel": "toss",
+      "shop": "토스쇼핑 · 라이프컬처",
+      "category": "푸드·간식",
+      "originalPrice": null,
+      "price": 7900,
+      "reason": "한입 크기 1kg, 커피·차에 곁들이는 홈파티 디저트",
+      "meta": "평점 4.7 · 리뷰 1,006 · 약과 2위 · 내일 도착",
+      "note": "하나씩 개별 포장 · 덜 단 맛",
+      "icon": "snack",
+      "link": "https://toss.shopping/_m/zH9OFb0o",
+      "linkLabel": "토스쇼핑에서 보기",
+      "today": true,
+      "tags": [
+        "쉐어링크"
+      ],
+      "affiliate": {
+        "type": "toss",
+        "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      },
+      "updatedAt": "2026-12-05T08:20:00+09:00",
+      "priceBasis": "토스쇼핑 쉐어링크 링크 관리 2026-12-05 08:10 판매가"
+    },
+    {
+      "no": 25,
+      "id": "ocean-glass-classic-champagne-4",
+      "name": "오션글라스 클래식 샴페인잔, 200ml, 4개",
+      "channel": "coupang",
+      "shop": "쿠팡",
+      "category": "생활·주방",
+      "originalPrice": 29640,
+      "price": 13750,
+      "reason": "1개 3,438원, 4개면 홈파티 건배용으로 충분",
+      "meta": "상품평 20 · 만족도 90% · 로켓배송 내일(일) 도착",
+      "note": "정가 29,640원 → 53% 할인 · 19,800원 미만 주문 시 배송비 별도",
+      "icon": "glass",
+      "link": "https://link.coupang.com/a/jdIGEdqt88",
+      "linkLabel": "쿠팡에서 보기",
+      "today": true,
+      "tags": [
+        "로켓배송"
+      ],
+      "affiliate": {
+        "type": "coupang",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      },
+      "updatedAt": "2026-12-05T08:20:00+09:00",
+      "priceBasis": "쿠팡 파트너스 상품 조회 2026-12-05 08:12 판매가"
+    },
+    {
+      "no": 24,
+      "id": "maxmax-easymeal-tableware-set",
+      "name": "맥스앤맥스 이지밀 데일리 혼합 식기세트 (다이닝볼 4개 + 원형 핸들 플레이트 2개 + 사각 핸들 플레이트 2개), 1세트",
+      "channel": "toss",
+      "shop": "토스쇼핑 · 맥스앤맥스",
+      "category": "생활·주방",
+      "originalPrice": null,
+      "price": 8390,
+      "reason": "그릇 8개 한 세트, 4인 식탁을 한 번에",
+      "meta": "평점 4.5 · 리뷰 811 · 홈세트·식기세트 1위 · 내일 도착",
+      "note": "선착순특가 · 지금 30일 내 최저가",
+      "icon": "plate",
+      "link": "https://toss.shopping/_m/byrrA3Zi",
+      "linkLabel": "토스쇼핑에서 보기",
+      "today": true,
+      "tags": [
+        "쉐어링크"
+      ],
+      "affiliate": {
+        "type": "toss",
+        "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      },
+      "updatedAt": "2026-12-05T08:20:00+09:00",
+      "priceBasis": "토스쇼핑 쉐어링크 링크 관리 2026-12-05 08:05 판매가"
+    },
     {
       "no": 23,
       "id": "toss-cable-knit-fleece-pajama",
@@ -22,7 +100,7 @@
       "icon": "pajama",
       "link": "https://toss.shopping/_m/PLWuloap",
       "linkLabel": "토스쇼핑에서 보기",
-      "today": true,
+      "today": false,
       "tags": [
         "쉐어링크"
       ],
@@ -48,7 +126,7 @@
       "icon": "heater",
       "link": "https://link.coupang.com/a/jb3RbqK2DI",
       "linkLabel": "쿠팡에서 보기",
-      "today": true,
+      "today": false,
       "tags": [
         "가성비"
       ],
@@ -74,7 +152,7 @@
       "icon": "heater",
       "link": "https://link.coupang.com/a/jb3PrtpNeu",
       "linkLabel": "쿠팡에서 보기",
-      "today": true,
+      "today": false,
       "tags": [
         "가성비"
       ],
@@ -499,5 +577,5 @@
       "tags": []
     }
   ],
-  "nextNo": 24
+  "nextNo": 27
 }
