@@ -1,12 +1,90 @@
 {
-  "updatedAt": "2026-12-05T08:20:00+09:00",
-  "priceBasis": "2026-12-05 오전 8시 10~20분, 쿠팡 파트너스 상품 조회와 토스쇼핑 쉐어링크에서 직접 확인한 판매가",
+  "updatedAt": "2026-12-06T08:15:00+09:00",
+  "priceBasis": "2026-12-06 오전 8시 7~10분, 쿠팡 파트너스 상품 조회와 토스쇼핑 쉐어링크 베스트 랭킹에서 직접 확인한 판매가",
   "channels": {
     "youtube": "https://www.youtube.com/@jangbagunirob",
     "blog": "https://blog.naver.com/jangbagunirob",
     "instagram": "https://www.instagram.com/yougyeom0/"
   },
   "deals": [
+    {
+      "no": 29,
+      "id": "reto-christmas-snowglobe-led",
+      "name": "레토 크리스마스 스노우볼 LED 무드등, 눈사람, 1개",
+      "channel": "coupang",
+      "shop": "쿠팡",
+      "category": "생활·주방",
+      "originalPrice": null,
+      "price": 9900,
+      "reason": "9,900원으로 끝내는 연말 무드, 랜턴형 스노우볼",
+      "meta": "랜턴형 스노우볼 · 눈사람 · 1개",
+      "note": "할인 없이 9,900원 · 상품평 수는 상세페이지 접근 제한으로 확인 못 함",
+      "icon": "lamp",
+      "link": "https://link.coupang.com/a/jfnzuPzQrY",
+      "linkLabel": "쿠팡에서 보기",
+      "today": true,
+      "tags": [
+        "연말소품"
+      ],
+      "affiliate": {
+        "type": "coupang",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      },
+      "updatedAt": "2026-12-06T08:15:00+09:00",
+      "priceBasis": "쿠팡 파트너스 상품 조회 2026-12-06 08:09 판매가"
+    },
+    {
+      "no": 28,
+      "id": "modern-mink-fleece-blanket-190x230",
+      "name": "모던 밍크 극세사 담요, 카페모카, 190×230cm, 1개",
+      "channel": "toss",
+      "shop": "토스쇼핑 · 케이케이컴퍼니",
+      "category": "생활·주방",
+      "originalPrice": null,
+      "price": 16900,
+      "reason": "190×230cm 대형 극세사, 소파에서 두 사람이 덮는 크기",
+      "meta": "평점 4.4 · 리뷰 84 · 담요 1위 · 내일 도착",
+      "note": "토스쇼핑 16,900원 · 쿠폰·회원가에 따라 달라질 수 있음",
+      "icon": "blanket",
+      "link": "https://toss.shopping/_m/LmwyH54o",
+      "linkLabel": "토스쇼핑에서 보기",
+      "today": true,
+      "tags": [
+        "쉐어링크"
+      ],
+      "affiliate": {
+        "type": "toss",
+        "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      },
+      "updatedAt": "2026-12-06T08:15:00+09:00",
+      "priceBasis": "토스쇼핑 쉐어링크 베스트 랭킹 2026-12-06 08:08 판매가"
+    },
+    {
+      "no": 27,
+      "id": "comet-basic-auto-long-umbrella",
+      "name": "코멧 베이직 자동 장우산, 블랙, 1개",
+      "channel": "coupang",
+      "shop": "쿠팡",
+      "category": "뷰티·패션",
+      "originalPrice": 11990,
+      "price": 8690,
+      "reason": "정가 11,990원에서 27% 내려 8,690원, 원터치 자동 장우산",
+      "meta": "상품평 3,973 · 한 달 1,000명 이상 구매 · 내일(12/7) 도착",
+      "note": "정가 11,990원 → 27% 할인 · 로켓배송 19,800원 미만은 배송비 별도",
+      "icon": "umbrella",
+      "link": "https://link.coupang.com/a/jfnl5eQi9k",
+      "linkLabel": "쿠팡에서 보기",
+      "today": true,
+      "tags": [
+        "로켓배송"
+      ],
+      "affiliate": {
+        "type": "coupang",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      },
+      "updatedAt": "2026-12-06T08:15:00+09:00",
+      "priceBasis": "쿠팡 파트너스 상품 조회 2026-12-06 08:07 판매가"
+    },
     {
       "no": 26,
       "id": "honeyguma-mini-yakgwa-1kg",
@@ -22,7 +100,7 @@
       "icon": "snack",
       "link": "https://toss.shopping/_m/zH9OFb0o",
       "linkLabel": "토스쇼핑에서 보기",
-      "today": true,
+      "today": false,
       "tags": [
         "쉐어링크"
       ],
@@ -48,7 +126,7 @@
       "icon": "glass",
       "link": "https://link.coupang.com/a/jdIGEdqt88",
       "linkLabel": "쿠팡에서 보기",
-      "today": true,
+      "today": false,
       "tags": [
         "로켓배송"
       ],
@@ -74,7 +152,7 @@
       "icon": "plate",
       "link": "https://toss.shopping/_m/byrrA3Zi",
       "linkLabel": "토스쇼핑에서 보기",
-      "today": true,
+      "today": false,
       "tags": [
         "쉐어링크"
       ],
@@ -577,5 +655,5 @@
       "tags": []
     }
   ],
-  "nextNo": 27
+  "nextNo": 30
 }
