@@ -1,12 +1,93 @@
 {
-  "updatedAt": "2026-12-06T08:15:00+09:00",
-  "priceBasis": "2026-12-06 오전 8시 7~10분, 쿠팡 파트너스 상품 조회와 토스쇼핑 쉐어링크 베스트 랭킹에서 직접 확인한 판매가",
+  "updatedAt": "2026-12-07T08:25:00+09:00",
+  "priceBasis": "2026-12-07 오전 8시 9~12분, 쿠팡 상품페이지 판매가와 토스쇼핑 쉐어링크 상품 상세에서 직접 확인한 가격",
   "channels": {
     "youtube": "https://www.youtube.com/@jangbagunirob",
     "blog": "https://blog.naver.com/jangbagunirob",
     "instagram": "https://www.instagram.com/yougyeom0/"
   },
   "deals": [
+    {
+      "no": 32,
+      "id": "touch-light-indoor-dry-capsule-detergent-120",
+      "name": "터치 라이트 실내건조 아토캡 라벤더 캡슐세제, 8g, 120개입, 1개",
+      "channel": "toss",
+      "shop": "토스쇼핑 · 바른하나",
+      "category": "생활·주방",
+      "originalPrice": 13900,
+      "price": 6500,
+      "reason": "실내건조 전용 캡슐세제, 120개입 6,500원(개당 55원)",
+      "meta": "평점 4.7 · 리뷰 13,812 · 캡슐세제 6위 · 오늘출발",
+      "note": "선착순특가 53% · 실내건조 냄새 잡는 아토캡 · 8g×120개입",
+      "icon": "detergent",
+      "link": "https://toss.shopping/_m/ThDEIA1s",
+      "linkLabel": "토스쇼핑에서 보기",
+      "today": true,
+      "tags": [
+        "쉐어링크",
+        "실내건조"
+      ],
+      "affiliate": {
+        "type": "toss",
+        "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      },
+      "updatedAt": "2026-12-07T08:25:00+09:00",
+      "priceBasis": "토스쇼핑 쉐어링크 2026-12-07 08:10 판매가"
+    },
+    {
+      "no": 31,
+      "id": "kaf-shoe-dryer-kf-dl3",
+      "name": "카프 가정 휴대용 신발 건조기 KF-DL3, 화이트, 1개",
+      "channel": "coupang",
+      "shop": "쿠팡",
+      "category": "가전·디지털",
+      "originalPrice": 21900,
+      "price": 14900,
+      "reason": "젖은 운동화 2시간 건조, 정가 21,900원에서 31% 내린 14,900원",
+      "meta": "상품평 228 · 100명 이상 만족 · 내일(화) 새벽 도착",
+      "note": "2·4·8시간 타이머 · 1켤레 · 60×30×170mm · 신발 1켤레 기준",
+      "icon": "shoe",
+      "link": "https://link.coupang.com/a/jg2BteMP5E",
+      "linkLabel": "쿠팡에서 보기",
+      "today": true,
+      "tags": [
+        "로켓배송",
+        "비오는날"
+      ],
+      "affiliate": {
+        "type": "coupang",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      },
+      "updatedAt": "2026-12-07T08:25:00+09:00",
+      "priceBasis": "쿠팡 상품페이지 2026-12-07 08:09 판매가(21,900→14,900, 31%)"
+    },
+    {
+      "no": 30,
+      "id": "comet-home-folding-large-drying-rack",
+      "name": "코멧 홈 접이식 대형 빨래건조대, 그레이, 1개",
+      "channel": "coupang",
+      "shop": "쿠팡",
+      "category": "생활·주방",
+      "originalPrice": 24000,
+      "price": 15210,
+      "reason": "살대 20개 스테인리스 대형, 정가 24,000원에서 36% 내린 15,210원",
+      "meta": "상품평 23,260 · 한 달 1만 명 이상 구매 · 내일(화) 도착",
+      "note": "와우 가입 쿠폰 적용 시 13,240원(44%) · 로켓 19,800원 미만 배송비 별도",
+      "icon": "rack",
+      "link": "https://link.coupang.com/a/jg2zVpA0FU",
+      "linkLabel": "쿠팡에서 보기",
+      "today": true,
+      "tags": [
+        "로켓배송",
+        "실내건조"
+      ],
+      "affiliate": {
+        "type": "coupang",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      },
+      "updatedAt": "2026-12-07T08:25:00+09:00",
+      "priceBasis": "쿠팡 상품페이지 2026-12-07 08:12 판매가(24,000→15,210, 36%)"
+    },
     {
       "no": 29,
       "id": "reto-christmas-snowglobe-led",
@@ -22,7 +103,7 @@
       "icon": "lamp",
       "link": "https://link.coupang.com/a/jfnzuPzQrY",
       "linkLabel": "쿠팡에서 보기",
-      "today": true,
+      "today": false,
       "tags": [
         "연말소품"
       ],
@@ -48,7 +129,7 @@
       "icon": "blanket",
       "link": "https://toss.shopping/_m/LmwyH54o",
       "linkLabel": "토스쇼핑에서 보기",
-      "today": true,
+      "today": false,
       "tags": [
         "쉐어링크"
       ],
@@ -74,7 +155,7 @@
       "icon": "umbrella",
       "link": "https://link.coupang.com/a/jfnl5eQi9k",
       "linkLabel": "쿠팡에서 보기",
-      "today": true,
+      "today": false,
       "tags": [
         "로켓배송"
       ],
@@ -655,5 +736,5 @@
       "tags": []
     }
   ],
-  "nextNo": 30
+  "nextNo": 33
 }
