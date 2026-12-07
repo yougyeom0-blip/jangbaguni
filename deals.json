@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:25:00+09:00",
+  "updatedAt": "2026-12-08T08:16:00+09:00",
   "priceBasis": "2026-12-07 오전 8시 9~12분, 쿠팡 상품페이지 판매가와 토스쇼핑 쉐어링크 상품 상세에서 직접 확인한 가격",
   "channels": {
     "youtube": "https://www.youtube.com/@jangbagunirob",
@@ -7,6 +7,90 @@
     "instagram": "https://www.instagram.com/yougyeom0/"
   },
   "deals": [
+    {
+      "no": 33,
+      "id": "haruon-soldier-hotpack-160g-30",
+      "name": "하루온 군인핫팩 포켓용 대용량 핫팩 160g, 30개",
+      "channel": "coupang",
+      "shop": "쿠팡",
+      "category": "생활·주방",
+      "originalPrice": 19500,
+      "price": 12710,
+      "reason": "개당 424원, 160g 대용량 20시간 표기 핫팩 30개",
+      "meta": "평점 5.0 · 리뷰 15,395 · 내일(수) 12/9 도착",
+      "note": "최고온도 70℃ 표기 · 개별 밀봉 · 겨울 상비용 30개",
+      "icon": "hand",
+      "link": "https://link.coupang.com/a/jiHm3cQz6G",
+      "linkLabel": "쿠팡에서 보기",
+      "today": true,
+      "tags": [
+        "쿠팡파트너스",
+        "핫팩",
+        "한파"
+      ],
+      "affiliate": {
+        "type": "coupang",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      },
+      "updatedAt": "2026-12-08T08:16:00+09:00",
+      "priceBasis": "쿠팡 파트너스 링크생성 2026-12-08 08:14 판매가(정가 19,500원·34%)"
+    },
+    {
+      "no": 34,
+      "id": "marnfive-mens-heattouch-heattech-set",
+      "name": "마른파이브 남성용 히트터치 기모 발열내의 세트",
+      "channel": "coupang",
+      "shop": "쿠팡",
+      "category": "뷰티·패션",
+      "originalPrice": 25800,
+      "price": 15500,
+      "reason": "기모 발열내의 상하 세트 15,500원, 남녀 각각 판매",
+      "meta": "정가 25,800원 → 39% 할인 · 여성용도 동일가",
+      "note": "상의+하의 세트 · 겨울 출퇴근 이너웨어",
+      "icon": "pajama",
+      "link": "https://link.coupang.com/a/jiHrkfFlyS",
+      "linkLabel": "쿠팡에서 보기",
+      "today": true,
+      "tags": [
+        "쿠팡파트너스",
+        "발열내의",
+        "한파"
+      ],
+      "affiliate": {
+        "type": "coupang",
+        "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      },
+      "updatedAt": "2026-12-08T08:16:00+09:00",
+      "priceBasis": "쿠팡 파트너스 링크생성 2026-12-08 08:15 판매가(정가 25,800원·39%)"
+    },
+    {
+      "no": 35,
+      "id": "sosorak-bukchon-sujebi-6",
+      "name": "소소락 북촌 항아리 얼큰수제비 6인분, 생수제비 1kg + 고추장 수제비소스 50g 6개, 1세트",
+      "channel": "toss",
+      "shop": "토스쇼핑 · 주식회사 두드림",
+      "category": "푸드·간식",
+      "originalPrice": 16900,
+      "price": 6115,
+      "reason": "비 오는 날 수제비 6인분 6,115원(1인분 약 1,019원)",
+      "meta": "평점 4.4 · 리뷰 2,528 · 찌개·탕 밀키트 1위 · 무료배송·내일도착",
+      "note": "선착순특가 63% · 생수제비 1kg + 고추장 소스 6개",
+      "icon": "plate",
+      "link": "https://toss.shopping/_m/7HeldyJ2",
+      "linkLabel": "토스쇼핑에서 보기",
+      "today": true,
+      "tags": [
+        "쉐어링크",
+        "수제비",
+        "비오는날"
+      ],
+      "affiliate": {
+        "type": "toss",
+        "disclosure": "이 포스팅은 토스쇼핑 쉐어링크 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+      },
+      "updatedAt": "2026-12-08T08:16:00+09:00",
+      "priceBasis": "토스쇼핑 쉐어링크 2026-12-08 08:14 판매가(정가 16,900원·63%)"
+    },
     {
       "no": 32,
       "id": "touch-light-indoor-dry-capsule-detergent-120",
@@ -22,7 +106,7 @@
       "icon": "detergent",
       "link": "https://toss.shopping/_m/ThDEIA1s",
       "linkLabel": "토스쇼핑에서 보기",
-      "today": true,
+      "today": false,
       "tags": [
         "쉐어링크",
         "실내건조"
@@ -49,7 +133,7 @@
       "icon": "shoe",
       "link": "https://link.coupang.com/a/jg2BteMP5E",
       "linkLabel": "쿠팡에서 보기",
-      "today": true,
+      "today": false,
       "tags": [
         "로켓배송",
         "비오는날"
@@ -76,7 +160,7 @@
       "icon": "rack",
       "link": "https://link.coupang.com/a/jg2zVpA0FU",
       "linkLabel": "쿠팡에서 보기",
-      "today": true,
+      "today": false,
       "tags": [
         "로켓배송",
         "실내건조"
@@ -736,5 +820,5 @@
       "tags": []
     }
   ],
-  "nextNo": 33
+  "nextNo": 36
 }
