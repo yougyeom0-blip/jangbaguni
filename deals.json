@@ -1,12 +1,96 @@
 {
- "updatedAt": "2026-12-09T08:32:00+09:00",
- "priceBasis": "2026-12-09 오전 8시 5~25분, 쿠팡 파트너스 링크생성 기준가와 쿠팡 상품페이지 판매가를 함께 확인",
+ "updatedAt": "2026-12-10T08:20:00+09:00",
+ "priceBasis": "2026-12-10 오전 8시 10~20분, 쿠팡 파트너스 링크생성 기준가(정가·판매가)와 쿠팡 상품페이지 판매가를 함께 확인",
  "channels": {
   "youtube": "https://www.youtube.com/@jangbagunirob",
   "blog": "https://blog.naver.com/jangbagunirob",
   "instagram": "https://www.instagram.com/yougyeom0/"
  },
  "deals": [
+  {
+   "no": 39,
+   "id": "yankee-votive-4-b-giftset-bag",
+   "name": "양키캔들 보티브 캔들 4종 B 선물 세트 + 쇼핑백, 블랙체리·클린코튼·핑크샌드·미드썸머나잇, 250g, 1개",
+   "channel": "coupang",
+   "shop": "쿠팡",
+   "category": "생활·주방",
+   "originalPrice": 18600,
+   "price": 9090,
+   "reason": "정가 18,600원 → 9,090원(51%), 쇼핑백까지 포함된 선물 세트",
+   "meta": "상품평 107 · 92명 만족 · 내일(금) 12/11 도착",
+   "note": "향 4종 미니 캔들 + 선물 박스 + 쇼핑백 · 리뷰에 '만원 이하 선물용' 후기 다수",
+   "icon": "lamp",
+   "link": "https://link.coupang.com/a/jl1yk7hR8u",
+   "linkLabel": "쿠팡에서 보기",
+   "today": true,
+   "tags": [
+    "쿠팡파트너스",
+    "연말선물",
+    "향초"
+   ],
+   "affiliate": {
+    "type": "coupang",
+    "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+   },
+   "updatedAt": "2026-12-10T08:20:00+09:00",
+   "priceBasis": "쿠팡 상품페이지 2026-12-10 08:13 판매가(18,600→9,090, 51%) + 파트너스 링크생성 기준가 일치"
+  },
+  {
+   "no": 40,
+   "id": "klina-one-touch-tumbler-500-black",
+   "name": "클리나 원터치 텀블러, 블랙, 500ml, 1개",
+   "channel": "coupang",
+   "shop": "쿠팡",
+   "category": "생활·주방",
+   "originalPrice": 19900,
+   "price": 9900,
+   "reason": "정가 19,900원 → 9,900원(50%), 원터치 스테인리스 보온·보냉 텀블러",
+   "meta": "500ml · 블랙 · 내일(금) 12/11 도착",
+   "note": "출근길 머그 대신 쓰는 500ml 원터치 텀블러 · 상품평 수는 상세페이지 접근 제한으로 확인 못 함",
+   "icon": "mug",
+   "link": "https://link.coupang.com/a/jl1Bw2e7bw",
+   "linkLabel": "쿠팡에서 보기",
+   "today": true,
+   "tags": [
+    "쿠팡파트너스",
+    "연말선물",
+    "텀블러"
+   ],
+   "affiliate": {
+    "type": "coupang",
+    "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+   },
+   "updatedAt": "2026-12-10T08:20:00+09:00",
+   "priceBasis": "쿠팡 파트너스 링크생성 2026-12-10 08:17 판매가(19,900→9,900, 50%)"
+  },
+  {
+   "no": 41,
+   "id": "nodesign-sleep-socks-4-giftbox",
+   "name": "노디자인 따뜻한 수면 양말 선물세트 4종 세트 + 기프트 박스",
+   "channel": "coupang",
+   "shop": "쿠팡",
+   "category": "뷰티·패션",
+   "originalPrice": 25800,
+   "price": 7800,
+   "reason": "정가 25,800원 → 7,800원(69%), 4켤레에 1,950원꼴",
+   "meta": "4켤레 + 기프트 박스 · 내일(금) 12/11 도착",
+   "note": "보들보들 기모 수면양말 4켤레 · 케이스 포함이라 포장 없이 선물",
+   "icon": "pajama",
+   "link": "https://link.coupang.com/a/jl1CSLY3EG",
+   "linkLabel": "쿠팡에서 보기",
+   "today": true,
+   "tags": [
+    "쿠팡파트너스",
+    "연말선물",
+    "수면양말"
+   ],
+   "affiliate": {
+    "type": "coupang",
+    "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+   },
+   "updatedAt": "2026-12-10T08:20:00+09:00",
+   "priceBasis": "쿠팡 파트너스 링크생성 2026-12-10 08:18 판매가(25,800→7,800, 69%)"
+  },
   {
    "no": 36,
    "id": "cxmas-minitree-elegance-28-1set",
@@ -22,7 +106,7 @@
    "icon": "lamp",
    "link": "https://link.coupang.com/a/jkmjaKjAIK",
    "linkLabel": "쿠팡에서 보기",
-   "today": true,
+   "today": false,
    "tags": [
     "쿠팡파트너스",
     "크리스마스",
@@ -50,7 +134,7 @@
    "icon": "meat",
    "link": "https://link.coupang.com/a/jkmhdmuLK0",
    "linkLabel": "쿠팡에서 보기",
-   "today": true,
+   "today": false,
    "tags": [
     "쿠팡파트너스",
     "부대찌개",
@@ -78,7 +162,7 @@
    "icon": "mug",
    "link": "https://link.coupang.com/a/jkme7RR2nk",
    "linkLabel": "쿠팡에서 보기",
-   "today": true,
+   "today": false,
    "tags": [
     "쿠팡파트너스",
     "뱅쇼",
@@ -904,5 +988,5 @@
    "tags": []
   }
  ],
- "nextNo": 39
+ "nextNo": 42
 }
