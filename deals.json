@@ -1,12 +1,96 @@
 {
- "updatedAt": "2026-12-10T08:20:00+09:00",
- "priceBasis": "2026-12-10 오전 8시 10~20분, 쿠팡 파트너스 링크생성 기준가(정가·판매가)와 쿠팡 상품페이지 판매가를 함께 확인",
+ "updatedAt": "2026-12-11T08:30:00+09:00",
+ "priceBasis": "2026-12-11 오전 8시 10~20분, 쿠팡 파트너스 링크생성 기준가(정가·판매가)와 쿠팡 상품페이지 판매가를 함께 확인",
  "channels": {
   "youtube": "https://www.youtube.com/@jangbagunirob",
   "blog": "https://blog.naver.com/jangbagunirob",
   "instagram": "https://www.instagram.com/yougyeom0/"
  },
  "deals": [
+  {
+   "no": 42,
+   "id": "dearstep-touch-winter-fleece-gloves",
+   "name": "디어스텝 터치 방한 털장갑 겨울 기모 장갑, 블랙, L, 1세트",
+   "channel": "coupang",
+   "shop": "쿠팡",
+   "category": "뷰티·패션",
+   "originalPrice": 19800,
+   "price": 3800,
+   "reason": "정가 19,800원 → 3,800원(80%), 장갑 한 켤레 3,800원",
+   "meta": "상품평 1,583 · 1,000명 이상 만족 · 내일(토) 12/12 도착",
+   "note": "기모 안감 + 손바닥 미끄럼 방지 패드 · 장갑 낀 채 스마트폰 터치 · 남녀공용",
+   "icon": "gloves",
+   "link": "https://link.coupang.com/a/jnGhWN7E2C",
+   "linkLabel": "쿠팡에서 보기",
+   "today": true,
+   "tags": [
+    "쿠팡파트너스",
+    "한파",
+    "방한장갑"
+   ],
+   "affiliate": {
+    "type": "coupang",
+    "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+   },
+   "updatedAt": "2026-12-11T08:30:00+09:00",
+   "priceBasis": "쿠팡 상품페이지 2026-12-11 08:13 판매가(19,800→3,800, 80%) 직접 확인"
+  },
+  {
+   "no": 43,
+   "id": "laserre-winter-fleece-balaclava",
+   "name": "라세르 겨울 방한 기모 바라클라바",
+   "channel": "coupang",
+   "shop": "쿠팡",
+   "category": "뷰티·패션",
+   "originalPrice": 65000,
+   "price": 9800,
+   "reason": "정가 65,000원 → 9,800원(85%), 모자+넥워머를 하나로",
+   "meta": "기모 안감 · 방한 마스크 겸용 · 남녀공용",
+   "note": "머리·목·턱을 한 번에 감싸는 바라클라바 · 오토바이·자전거 출퇴근에",
+   "icon": "scarf",
+   "link": "https://link.coupang.com/a/jnGoE6unTM",
+   "linkLabel": "쿠팡에서 보기",
+   "today": true,
+   "tags": [
+    "쿠팡파트너스",
+    "한파",
+    "바라클라바"
+   ],
+   "affiliate": {
+    "type": "coupang",
+    "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+   },
+   "updatedAt": "2026-12-11T08:30:00+09:00",
+   "priceBasis": "쿠팡 파트너스 링크생성 기준가 2026-12-11 08:15(65,000→9,800, 85%)"
+  },
+  {
+   "no": 44,
+   "id": "onthef-soft-double-fleece-blanket",
+   "name": "온더프 부드러운 양면 극세사 대형 담요",
+   "channel": "coupang",
+   "shop": "쿠팡",
+   "category": "생활·주방",
+   "originalPrice": 29700,
+   "price": 11000,
+   "reason": "정가 29,700원 → 11,000원(62%), 1만원대 대형 극세사 담요",
+   "meta": "양면 극세사 · 대표 이미지에 수면양말 1겁레 증정 표기",
+   "note": "소파·침대·차량 겸용 대형 담요 · 가볍고 보들보들한 양면 극세사",
+   "icon": "blanket",
+   "link": "https://link.coupang.com/a/jnGvtXY0OG",
+   "linkLabel": "쿠팡에서 보기",
+   "today": true,
+   "tags": [
+    "쿠팡파트너스",
+    "한파",
+    "극세사담요"
+   ],
+   "affiliate": {
+    "type": "coupang",
+    "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
+   },
+   "updatedAt": "2026-12-11T08:30:00+09:00",
+   "priceBasis": "쿠팡 파트너스 링크생성 기준가 2026-12-11 08:16(29,700→11,000, 62%)"
+  },
   {
    "no": 39,
    "id": "yankee-votive-4-b-giftset-bag",
@@ -22,7 +106,7 @@
    "icon": "lamp",
    "link": "https://link.coupang.com/a/jl1yk7hR8u",
    "linkLabel": "쿠팡에서 보기",
-   "today": true,
+   "today": false,
    "tags": [
     "쿠팡파트너스",
     "연말선물",
@@ -50,7 +134,7 @@
    "icon": "mug",
    "link": "https://link.coupang.com/a/jl1Bw2e7bw",
    "linkLabel": "쿠팡에서 보기",
-   "today": true,
+   "today": false,
    "tags": [
     "쿠팡파트너스",
     "연말선물",
@@ -78,7 +162,7 @@
    "icon": "pajama",
    "link": "https://link.coupang.com/a/jl1CSLY3EG",
    "linkLabel": "쿠팡에서 보기",
-   "today": true,
+   "today": false,
    "tags": [
     "쿠팡파트너스",
     "연말선물",
@@ -988,5 +1072,5 @@
    "tags": []
   }
  ],
- "nextNo": 42
+ "nextNo": 45
 }
